@@ -1,0 +1,42 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFFFFF"
+    android:fitsSystemWindows="true" android:focusableInTouchMode="true"
+    android:theme="@style/ThemeOverlay.Material3.Light">
+
+    <TextView android:layout_width="match_parent" android:layout_height="56dp"
+        android:background="#4A6FA5" android:gravity="center"
+        android:text="GRADES" android:textColor="#FFFFFF"
+        android:textSize="20sp" android:textStyle="bold"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <TextView android:text="REPORT A PROBLEM" android:textStyle="bold"
+                android:gravity="center"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:text="Help us improve Grades.&#10;Report an error or suggest an improvement."
+                android:gravity="center" android:paddingVertical="12dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+            <Spinner android:id="@+id/sp_type"
+                android:layout_width="match_parent" android:layout_height="48dp"/>
+            <EditText android:id="@+id/et_programme" android:hint="Programme (Optional)"
+                android:inputType="text"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <EditText android:id="@+id/et_description" android:hint="Description"
+                android:inputType="textMultiLine|textCapSentences"
+                android:gravity="top|start" android:maxLength="1000"
+                android:background="@drawable/cadre" android:padding="12dp"
+                android:layout_marginVertical="12dp"
+                android:layout_width="match_parent" android:layout_height="140dp"/>
+            <Button android:id="@+id/btn_envoyer" android:text="SUBMIT REPORT"
+                android:backgroundTint="#4A6FA5" android:layout_gravity="center"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/bar_bas"/>
+</LinearLayout>

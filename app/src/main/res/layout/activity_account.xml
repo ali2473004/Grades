@@ -1,0 +1,90 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFFFFF"
+    android:fitsSystemWindows="true"
+    android:theme="@style/ThemeOverlay.Material3.Light">
+
+    <TextView android:layout_width="match_parent" android:layout_height="56dp"
+        android:background="#4A6FA5" android:gravity="center"
+        android:text="GRADES" android:textColor="#FFFFFF"
+        android:textSize="20sp" android:textStyle="bold"/>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="12dp">
+
+            <TextView android:id="@+id/btn_profil" android:text="✎ Edit profile"
+                android:layout_width="wrap_content" android:layout_height="40dp"
+                android:layout_gravity="end" android:gravity="center"
+                android:paddingHorizontal="12dp" android:textColor="#4A6FA5"
+                android:background="@drawable/cadre"/>
+            <ImageView android:src="@drawable/account" android:layout_gravity="center"
+                android:layout_width="80dp" android:layout_height="80dp"/>
+            <TextView android:text="Ali Saidi&#10;ali@email.com" android:gravity="center"
+                android:textSize="16sp" android:paddingVertical="8dp"
+                android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+            <LinearLayout android:id="@+id/btn_alertes" android:gravity="center_vertical"
+                android:padding="12dp" android:background="@drawable/cadre"
+                android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:src="@drawable/proposer"
+                    android:layout_width="28dp" android:layout_height="28dp"/>
+                <TextView android:text="Alerts" android:textSize="16sp"
+                    android:paddingHorizontal="12dp"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                <TextView android:id="@+id/tv_point" android:text="●" android:textColor="#D32F2F"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:baselineAligned="false">
+
+                <LinearLayout android:orientation="vertical" android:padding="8dp"
+                    android:background="@drawable/cadre" android:layout_marginEnd="4dp"
+                    android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_height="match_parent">
+                    <TextView android:text="GRADE HISTORY" android:textStyle="bold"
+                        android:textColor="#4A6FA5"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="Read only" android:textSize="11sp"
+                        android:textColor="#888888"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:textSize="12sp" android:paddingTop="8dp"
+                        android:text="24/12/2026&#10;Modified Analyse exam&#10;&#10;23/12/2026&#10;Calculated Semester 1&#10;&#10;20/12/2026&#10;Added Algorithmique"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/bloc_dossiers" android:orientation="vertical"
+                    android:padding="8dp" android:background="@drawable/cadre"
+                    android:layout_marginStart="4dp"
+                    android:layout_width="0dp" android:layout_weight="1"
+                    android:layout_height="match_parent">
+                    <TextView android:text="MY RECORDS" android:textStyle="bold"
+                        android:textColor="#4A6FA5"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:text="✎ Tap to edit" android:textSize="11sp"
+                        android:textColor="#4A6FA5"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    <TextView android:textSize="12sp" android:paddingTop="8dp"
+                        android:text="2024-2025&#10;Licence 1: 12.45&#10;&#10;2025-2026&#10;Licence 2: 13.20&#10;&#10;2026-2027&#10;Licence 3: in progress"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="12dp">
+        <Button android:id="@+id/btn_reglages" android:text="SETTINGS"
+            android:backgroundTint="#4A6FA5" android:layout_marginEnd="8dp"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+        <Button android:id="@+id/btn_deconnexion" android:text="LOG OUT"
+            android:backgroundTint="#222222"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <include layout="@layout/bar_bas"/>
+</LinearLayout>
