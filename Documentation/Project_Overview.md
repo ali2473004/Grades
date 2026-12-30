@@ -1,177 +1,424 @@
 # Grades — Project Overview
 
-> **Project type:** Android mobile application  
-> **Project:** G3 — Projet 5 bis : Gestion des Moyennes Étudiant  
-> **Team size:** 4 students  
-> **Document status:** Working document — update it whenever an implementation decision changes.
-
 ## 1. Project Presentation
 
-**Grades** is an Android application designed to help university students consult academic programmes, enter and manage their grades, and calculate module, semester, and annual averages.
+**Application Name:** Grades  
+**Project Type:** Android Mobile Application  
+**Project:** G3 — Projet 5 bis : Gestion des Moyennes Étudiant  
+**Team Size:** 4 Students
 
-The application brings together an academic programme catalogue, an integrated semester grade table, automatic average calculations, favourites, and personal student features such as academic records, grade history, and alerts.
+Grades is a mobile application designed to help university students consult, manage, and track their academic grades.
 
-## 2. Context and Problem
+The application provides a catalogue of academic specialities and programmes containing semesters, teaching units, modules, coefficients, and evaluation structures.
 
-University students often need to calculate averages using different grades, coefficients, teaching units, and evaluation structures. These calculations can become difficult to manage manually, especially when modules do not all use the same assessment components.
+Students can enter and modify their grades, automatically calculate module and semester averages, and follow their academic performance throughout their university studies.
 
-Students may also find it difficult to keep their results from different academic years organized or to follow changes to their grades.
+The application also provides account management, academic records, grade history, favourites, and academic alerts.
 
-**Problem statement:** How can university students manage their grades and calculate academic averages more easily while keeping an organized record of their academic progress in a simple mobile application?
+## 2. Context and Problem Statement
+
+University students regularly calculate their averages using different grades, coefficients, and evaluation systems.
+
+These calculations can become difficult to manage manually, particularly when modules have different evaluation structures, such as continuous assessment, practical work, and final examinations.
+
+Furthermore, keeping track of previous academic results and monitoring academic progression can require additional organization.
+
+**Problem Statement:**
+
+How can we simplify university grade management and automatic average calculations while allowing students to preserve their academic results and monitor their academic progression through an accessible mobile application?
 
 ## 3. Proposed Solution
 
-Grades provides one place to search and consult academic programmes, enter or modify grades, and view automatically calculated results. Users can use the grade calculator without creating an account. Registered students can additionally manage a personal profile and preserve their own academic records.
+The proposed solution is Grades, an Android application that combines academic programme consultation, grade management, and automatic average calculations.
 
-Grade entry is integrated directly into the semester overview: students enter grades in the relevant module rows and see the updated averages in the same interface.
+Students can explore academic programmes, enter and modify grades, and immediately view updated averages.
+
+Registered students can additionally manage their personal profiles, preserve their academic records, consult their grade history, and receive alerts about missing or eliminatory grades.
+
+The application is designed to provide a simple and organized experience adapted to smartphones.
 
 ## 4. Project Objectives
 
-### General objective
+### 4.1 General Objective
 
-Develop a mobile application that simplifies the management of university grades and the calculation of academic averages.
+Develop a mobile application that simplifies academic grade management and automates university average calculations.
 
-### Functional objectives
+### 4.2 Functional Objectives
 
-- Search for and consult academic specialities and programmes.
-- Consult semesters, teaching units, modules, coefficients, and credits.
-- Enter, modify, and delete grades.
-- Support the assessment components applicable to each module, such as TD, TP, and examination grades.
-- Calculate module, teaching-unit, semester, and annual averages.
-- Save and manage favourite programmes.
-- Allow students to create an account and manage their profile.
-- Preserve personal academic records across academic years.
-- Consult grade history and academic alerts.
-- Submit a problem report or suggest an improvement.
+The application aims to:
+
+1. Allow users to search for and explore academic specialities and programmes.
+2. Allow users to enter, modify, and delete grades.
+3. Calculate module, teaching-unit, semester, and annual averages automatically.
+4. Support different evaluation structures, including TD, TP, and examinations.
+5. Allow users to save and manage favourite programmes.
+6. Preserve registered students' academic records across academic years.
+7. Provide grade history and academic alerts.
+8. Allow registered students to manage their personal and academic information.
+9. Provide a mechanism for reporting problems and suggesting improvements.
+
+### 4.3 Educational Objectives
+
+The project also aims to:
+
+- Apply UML concepts studied during the course.
+- Practise software requirements analysis and modelling.
+- Design structural, behavioural, and architectural diagrams.
+- Understand the relationship between UML models and Java implementation.
+- Practise partial code generation from UML.
+- Develop teamwork and project-management skills.
+- Use Git and GitHub for collaborative development.
+- Practise software testing and validation.
 
 ## 5. Project Scope
 
-### Included in the initial version
+The project scope defines the functionalities included in the initial version and the features deliberately excluded.
+
+### 5.1 Included in the Project
 
 - Android mobile application.
 - Academic speciality and programme catalogue.
-- Search and consultation of programmes, semesters, units, and modules.
+- Search and consultation of academic programmes.
+- Semester, teaching-unit, and module consultation.
 - Grade entry, modification, and deletion.
-- Weighted-average calculations.
-- Favourites.
+- Automatic weighted-average calculations.
+- Favourites management.
 - Student registration and authentication.
 - Personal academic records.
-- Grade history and alerts.
+- Grade history.
+- Academic alerts.
 - Account preferences.
 - Problem reporting.
 - Local data persistence.
 
-### Outside the initial scope
+### 5.2 Outside the Initial Scope
 
 - Moderator dashboard.
-- Teacher or university-administration accounts.
-- Online synchronization across multiple devices.
-- Complex cloud infrastructure or a remote academic server.
+- Teacher and university administration accounts.
+- Online synchronization between multiple devices.
+- Complex cloud infrastructure.
 - Online payment systems.
-- Advanced enterprise-level security.
 - Automatic retrieval of official university grades.
+- Advanced enterprise-level security infrastructure.
 
-The academic catalogue is initially prepared and maintained by the development team. Problem reports may use a simple email-based mechanism; a full backend service is not required for the initial version.
+Academic programmes will initially be prepared and maintained by the development team.
+
+The initial version focuses on local application functionality rather than requiring a remote backend server.
 
 ## 6. Main User Types
 
-### Guest (Visiteur)
+The application identifies two principal user types.
 
-A guest can search and consult programmes, enter and manage grades, calculate averages, use favourites, and submit a problem report without creating an account.
+### 6.1 Guest
 
-### Registered Student (Étudiant inscrit)
+A guest can use the main academic and calculation features without creating an account.
 
-A registered student has the guest capabilities and can also manage personal and academic information, consult personal academic records, view grade history and alerts, modify preferences, delete the account, and log out.
+Available actions include:
 
-There is no moderator actor in the initial version.
+- Search and consult academic programmes.
+- View semesters and modules.
+- Enter, modify, and delete grades.
+- Calculate academic averages.
+- Save and consult favourites locally.
+- Submit a problem report or suggestion.
+
+The grade-calculation functionality remains available without authentication.
+
+### 6.2 Registered Student
+
+A registered and authenticated student can access all guest functionalities, in addition to personal account features.
+
+These include:
+
+- Managing personal information.
+- Managing academic information.
+- Consulting personal academic records.
+- Consulting grade history.
+- Viewing academic alerts.
+- Modifying account preferences.
+- Deleting the account.
+- Logging out.
+
+The application distinguishes between independent calculations and the student's personal academic records.
 
 ## 7. Main Functional Areas
 
-- **Academic Catalogue:** specialities, programmes, semesters, teaching units, and modules.
-- **Grade Management:** grade entry, modification, deletion, validation, and result consultation.
-- **Average Calculation:** module, teaching-unit, semester, and annual averages.
-- **Favorites:** saving, searching, opening, and removing favourite programmes.
-- **Account Management:** registration, sign-in, profile editing, preferences, and account deletion.
-- **Academic Follow-up:** academic records, grade history, and alerts.
-- **Contribution:** problem reports and improvement suggestions.
+The application is organized around four main navigation sections.
 
-## 8. Technical Decisions and Development Environment
+### 7.1 Spécialités
 
-The following choices are documented for the project. The implementation should be checked against this list before the final report is submitted.
+The default section when the application opens.
 
-| Area | Selected technology / tool | Project use |
+It allows users to search for academic specialities and programmes and consult their academic structures.
+
+### 7.2 Favoris
+
+Allows users to save, search, consult, and remove favourite programmes.
+
+### 7.3 My Account
+
+Provides access to personal account functionalities after successful authentication.
+
+It includes profile management, academic records, grade history, alerts, and account settings.
+
+### 7.4 À Proposer
+
+Allows users to report application problems, incorrect academic information, calculation errors, missing modules, and suggestions for improvement.
+
+No separate moderator interface is included in the initial version.
+
+## 8. Academic Grade Management
+
+Grades allows users to enter their grades directly inside the semester overview.
+
+Each module can contain the evaluation fields applicable to its academic structure, such as:
+
+- TD (Travaux Dirigés).
+- TP (Travaux Pratiques).
+- Examination.
+
+Each module also has a coefficient, credits, and a calculated average.
+
+The application performs automatic calculations when a grade is entered or modified.
+
+It calculates:
+
+1. Module averages.
+2. Teaching-unit averages.
+3. Semester averages.
+4. Annual averages.
+
+The calculation weights must remain configurable because different modules or programmes may use different evaluation structures.
+
+The application also checks for missing grades and eliminatory grades when applicable.
+
+## 9. Technical Decisions and Development Environment
+
+The technologies were selected according to the project's requirements, the team's existing knowledge, and the need to connect UML modelling with implementation.
+
+| Category | Selected Technology | Purpose |
 |---|---|---|
-| Mobile platform | Android | Target platform for the application. |
-| Development environment | Android Studio | Creating, editing, building, running, and debugging the Android project. |
-| Build system | Gradle | Building the Android application and managing build dependencies. |
-| Programming language | Java | Application logic, data handling, and average-calculation operations inside the Android application. |
-| User interface | Android Views with XML layouts | Defining the mobile screens and their visual layout. |
-| Application architecture pattern | MVC (Model–View–Controller) | Separating application data and logic, the user interface, and the code that coordinates user interactions. |
-| Local database | SQLite with Room | Local structured storage. Room is the intended abstraction layer for working with the SQLite database. |
-| UML modelling | StarUML | Designing the UML diagrams and preparing models for code generation where appropriate. |
-| Version control | Git | Tracking changes to project files. |
-| Remote repository and collaboration | GitHub | Hosting the shared repository, documentation, UML deliverables, and application source code. |
-| Project and task management | Trello | Assigning tasks and following their progress. |
+| Mobile Platform | Android | Target platform |
+| Development Environment | Android Studio | Application development and debugging |
+| Programming Language | Java | Application logic and functionality |
+| Interface Design | XML Layouts | Android user-interface definition |
+| Database | SQLite | Local structured data storage |
+| Database Access | Room | Abstraction layer over SQLite, as specified in the project plan |
+| Architecture Pattern | MVC | Separation of application responsibilities |
+| UML Modelling | StarUML | Design and modelling of UML diagrams |
+| Build System | Gradle | Project building and dependency management |
+| Version Control | Git | Tracking source-code changes |
+| Code Hosting | GitHub | Shared repository and collaboration |
+| Project Management | Trello | Task organization and progress tracking |
 
-**MVC architecture (Model–View–Controller):** The application follows the MVC pattern to separate responsibilities:
+### 9.1 Android Studio
 
-- **Model:** represents and manages the application's data and core logic, including academic structures, grades, and average calculations.
-- **View:** represents the screens and visual elements presented to the student, using Android Views and XML layouts.
-- **Controller:** receives and coordinates user actions, connecting the View with the appropriate Model operations and updating what the user sees. In the Android implementation, this responsibility may be handled by the relevant Activity, Fragment, or controller classes, depending on the actual code structure.
+Android Studio is the main development environment used to create and manage the Android application.
 
-This separation is intended to make the application easier to understand, maintain, and extend. The final report should identify the actual classes that play each role rather than assuming every Android Activity or Fragment is a separate controller.
+It provides tools for Java development, interface design, application compilation, debugging, and emulator testing.
 
-**Architecture clarification:** Java is used for the application's internal logic; it should not be described as a separate server-side backend. The initial version is designed around local persistence on the smartphone and does not require a remote backend server.
+### 9.2 Java
 
-**Database clarification:** SQLite is the local database. Room is the planned Android persistence library used as an abstraction layer over SQLite. Confirm that Room is present in the actual implementation before describing it as implemented.
+Java is used to implement the application's internal logic and functionality.
 
-## 9. Project Organization and Methodology
+It is suitable for implementing calculation methods, data processing, application operations, and the classes represented in UML diagrams.
 
-The team follows a simplified Agile/Scrum-style workflow suitable for a four-student university project. Trello is the selected task-management tool. The board will organize tasks through these stages:
+The choice was influenced by the team's familiarity with Java and the programming concepts studied during the course.
 
-**Backlog → To Do → In Progress → Review → Done**
+### 9.3 XML Layouts
 
-Each task should identify its name, responsible team member, expected result, deadline, and current status.
+XML is used to define the Android application interfaces.
 
-GitHub is the selected shared repository for the project files. Once all collaborators have access, team members should pull the latest changes before working and before pushing their own changes. The project lead is responsible for reviewing and integrating the team's work.
+It describes the visual structure of screens and their interface components, while Java handles the associated application behaviour.
 
-## 10. Team Roles
+### 9.4 SQLite
 
-| Team role | Main responsibility |
-|---|---|
-| Student 1 — Project Lead (Chef de projet) | Coordination, documentation, GitHub, implementation support, and final integration. |
-| Student 2 — Analyst (Analyste) | Requirements analysis, actors, use cases, use-case specifications, and activity diagram. |
-| Student 3 — Architect/Designer (Architecte concepteur) | Sequence, state-transition, package, class, component, and deployment diagrams; UML consistency. |
-| Student 4 — Tester (Testeur) | Executing test cases, checking calculations and persistence, recording defects, and reporting results. |
+SQLite is selected for local data persistence.
 
-Students 2 and 3 collaborate on analysis and architecture. The project lead coordinates the work and supports implementation. The tester validates the application against the agreed test cases and records actual results in the separate testing documentation.
+It allows the application to store structured information directly on the smartphone, including grades, student information, favourites, and academic records.
 
-## 11. Development and Validation Approach
+The project plan specifies Room as an abstraction layer over SQLite.
 
-The project work is organized into five broad phases:
+### 9.5 MVC Architecture
 
-1. **Analysis and requirements:** define the scope, actors, functional requirements, and use cases.
-2. **UML modelling:** prepare the required behavioural, structural, and architecture diagrams.
-3. **Implementation:** develop the Android interfaces, application logic, average calculations, and local persistence.
-4. **Testing and validation:** execute test cases, verify calculations and persistence, record defects, and correct implementation errors.
-5. **Final integration:** integrate the documentation and implementation, review the UML deliverables, and prepare the final demonstration.
+The application follows the Model–View–Controller (MVC) architectural pattern.
 
-Detailed test cases and execution results are maintained separately under `Documentation/Testing/`.
+MVC separates the application's responsibilities into three main components:
 
-## 12. Important Implementation Principles
+**Model**
 
-- Validate grade inputs against the applicable academic scale.
-- Do not treat a missing grade as zero.
-- Support different assessment structures and configurable weights where required by the programme.
-- Keep independent calculations separate from a student's personal academic records.
-- Preserve saved grades and personal records according to the application's persistence rules.
-- Protect personal information and avoid storing passwords in plaintext.
-- Confirm account deletion before removing personal information.
+Represents the application's data and core logic.
 
-## 13. Related Project Folders
+It includes academic structures, student information, grades, and the operations required for calculations and data management.
 
-- `UML/` — UML diagrams and modelling files.
-- `Documentation/Testing/` — test cases and the test execution report.
-- `app/` — Android application source code and resources.
+**View**
 
-The repository `README.md` provides a short entry point to the project. This document is the more complete overview of the project's purpose, scope, decisions, tools, and organization.
+Represents the user interface.
+
+In Grades, XML layouts define the visual elements displayed to the user.
+
+**Controller**
+
+Coordinates interactions between the View and the Model.
+
+It receives user actions, invokes the appropriate operations, and updates the interface according to the resulting data.
+
+The purpose of MVC is to separate responsibilities and make the application easier to organize, understand, and maintain.
+
+### 9.6 StarUML
+
+StarUML is used to create the UML diagrams required for the project.
+
+It supports the modelling of system requirements, behaviour, class structures, and software architecture.
+
+It is also selected because the project requires connecting UML models with Java implementation through code generation.
+
+### 9.7 Git and GitHub
+
+Git is used for version control and tracking modifications to project files.
+
+GitHub hosts the shared project repository and provides a common environment for team collaboration.
+
+It is used to:
+
+- Share application source code.
+- Store project documentation.
+- Maintain UML diagrams.
+- Track modifications.
+- Integrate individual contributions.
+- Preserve previous versions of the project.
+
+The Chef de projet supervises the repository and handles final integration.
+
+### 9.8 Trello
+
+Trello is used to organize tasks and monitor project progress.
+
+It provides a visual workflow that allows team members to identify assigned tasks and follow their development status.
+
+## 10. Project Organization and Methodology
+
+The team follows a simplified Agile/Scrum-inspired organization adapted to a four-student university project.
+
+Work is divided into successive phases:
+
+1. **Analysis and Requirements:** Understanding the project, defining its scope, identifying actors, and preparing requirements.
+2. **UML Modelling:** Designing use-case, sequence, activity, class, package, component, and deployment diagrams.
+3. **Implementation:** Developing the Android application, implementing calculations, and integrating local data persistence.
+4. **Testing and Validation:** Executing test cases, identifying errors, and verifying application behaviour.
+5. **Final Integration:** Integrating the application, documentation, UML diagrams, and test results.
+
+### 10.1 Trello Workflow
+
+Tasks are organized using the following columns:
+
+`BACKLOG → TO DO → IN PROGRESS → REVIEW → DONE`
+
+Each task card identifies its name, responsible team member, expected result, deadline, and current status.
+
+### 10.2 GitHub Collaboration
+
+All team members work with the same shared repository.
+
+The Chef de projet manages the repository structure and final integration.
+
+Team members should retrieve the latest changes before pushing their own modifications and avoid editing the same file simultaneously whenever possible.
+
+## 11. Team Roles and Responsibilities
+
+The project is organized around four principal roles.
+
+### Student 1 — Chef de projet
+
+Main responsibilities:
+
+- Coordinate the project.
+- Organize and distribute tasks.
+- Supervise team progress.
+- Manage Trello and GitHub.
+- Prepare project documentation.
+- Supervise UML deliverables.
+- Lead implementation.
+- Integrate the final application and documentation.
+
+### Student 2 — Analyste
+
+Main responsibilities:
+
+- Analyse project requirements.
+- Identify application actors.
+- Prepare functional requirements.
+- Design the general use-case diagram.
+- Prepare use-case specifications.
+- Contribute to activity modelling.
+
+### Student 3 — Architecte concepteur
+
+Main responsibilities:
+
+- Design sequence diagrams.
+- Prepare the state-transition diagram.
+- Design the package diagram.
+- Prepare class diagrams.
+- Design component and deployment diagrams.
+- Ensure consistency between UML diagrams.
+
+### Student 4 — Testeur
+
+Main responsibilities:
+
+- Prepare and execute test cases.
+- Verify grade validation.
+- Verify module, semester, and annual calculations.
+- Test database persistence.
+- Verify application navigation.
+- Record errors and report failed tests.
+
+Students 2 and 3 collaborate on analysis and architectural modelling. The Chef de projet supervises the overall work and final integration.
+
+## 12. Testing and Validation
+
+Testing is an important part of the development process.
+
+The project includes a manual test checklist covering the principal application functionalities.
+
+The tests are organized into the following categories:
+
+- Grade input and validation.
+- Module average calculations.
+- Semester average calculations.
+- Annual average calculations.
+- Database storage and persistence.
+- Authentication.
+- Interface navigation.
+
+Each test records its identifier, expected result, actual result, status, and additional observations.
+
+The objective is to verify that the implemented application behaves according to the defined requirements and academic calculation rules.
+
+## 13. Important Project Principles
+
+The following principles guide the design and implementation of Grades:
+
+- Guests must be able to use the main calculation functionalities without registering.
+- Personal account functionalities require authentication.
+- Grade entry and semester consultation are integrated into the same interface.
+- Independent calculations remain separate from personal academic records.
+- Previous academic records must be preserved for registered students.
+- Grade calculations must support different evaluation structures.
+- Missing grades must not automatically be treated as zero.
+- Academic programmes are initially maintained by the development team.
+- Local persistence is used instead of requiring a complex remote infrastructure.
+- The application must remain simple and adapted to smartphone use.
+
+## 14. Conclusion
+
+Grades aims to provide a practical mobile solution for managing university grades and calculating academic averages.
+
+The project combines requirements analysis, UML modelling, application architecture, Java development, local database management, and software testing.
+
+It also provides an opportunity to practise collaborative software development through Git, GitHub, and Trello.
+
+The final evaluation of the project will consider the implemented functionalities, the consistency of the UML models, the quality of the application, and the results of testing and validation.
+
+*This conclusion can be updated after the final implementation and testing phases.*
