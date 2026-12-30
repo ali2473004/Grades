@@ -1,0 +1,117 @@
+# programme;semester;unit;module;coef;credits;grades
+# Informatique: Univ. Alger, Licence SI 2025-2026
+Informatique Licence 1;1;UE Fondamentale 1;Analyse 1;4;6;TD,Exam
+Informatique Licence 1;1;UE Fondamentale 1;Algèbre 1;2;4;TD,Exam
+Informatique Licence 1;1;UE Fondamentale 2;Algorithmique et structure de données 1;5;7;TP,TD,Exam
+Informatique Licence 1;1;UE Fondamentale 2;Structure machine 1;3;5;TD,Exam
+Informatique Licence 1;1;UE Méthodologique;Logiciels libres;1;2;Exam
+Informatique Licence 1;1;UE Transversale;Langue étrangère;1;2;Exam
+Informatique Licence 1;1;UE Découverte;Electricité générale;2;4;TD,Exam
+Informatique Licence 1;2;UE Fondamentale 1;Analyse 2;4;6;TD,Exam
+Informatique Licence 1;2;UE Fondamentale 1;Algèbre 2;2;4;TD,Exam
+Informatique Licence 1;2;UE Fondamentale 2;Algorithmique et structure de données 2;5;7;TP,TD,Exam
+Informatique Licence 1;2;UE Fondamentale 2;Structure machine 2;3;5;TD,Exam
+Informatique Licence 1;2;UE Méthodologique;Logique mathématique;1;2;TD,Exam
+Informatique Licence 1;2;UE Méthodologique;Introduction à l'intelligence artificielle;1;2;TP,Exam
+Informatique Licence 1;2;UE Découverte;Electronique fondamentale;2;4;TD,Exam
+Informatique Licence 2;1;UE Fondamentale 1;Architecture des ordinateurs;3;5;TP,TD,Exam
+Informatique Licence 2;1;UE Fondamentale 1;Algorithmique et structure de données 3;4;6;TP,TD,Exam
+Informatique Licence 2;1;UE Fondamentale 2;Systèmes d'information;2;4;TD,Exam
+Informatique Licence 2;1;UE Fondamentale 2;Programmation orientée objet 1;4;5;TP,Exam
+Informatique Licence 2;1;UE Méthodologique;Méthodes numériques;2;4;TP,Exam
+Informatique Licence 2;1;UE Méthodologique;Probabilités et statistique 1;2;4;TD,Exam
+Informatique Licence 2;1;UE Transversale;Gestion de projets;1;2;TD,Exam
+Informatique Licence 2;2;UE Fondamentale 1;Système d'exploitation 1;4;5;TP,TD,Exam
+Informatique Licence 2;2;UE Fondamentale 1;Théorie des langages;3;5;TD,Exam
+Informatique Licence 2;2;UE Fondamentale 2;Base de données;3;5;TP,TD,Exam
+Informatique Licence 2;2;UE Fondamentale 2;Programmation orientée objet 2;3;5;TP,Exam
+Informatique Licence 2;2;UE Méthodologique;Programmation linéaire;2;4;TD,Exam
+Informatique Licence 2;2;UE Méthodologique;Probabilités et statistique 2;2;4;TD,Exam
+Informatique Licence 2;2;UE Transversale;Entreprenariat;1;2;Exam
+Informatique Licence 3;1;UE Fondamentale 1;Réseaux;4;5;TP,TD,Exam
+Informatique Licence 3;1;UE Fondamentale 1;Compilation;3;5;TP,TD,Exam
+Informatique Licence 3;1;UE Fondamentale 2;Génie logiciel;3;5;TD,Exam
+Informatique Licence 3;1;UE Fondamentale 2;Développement d'applications web;3;5;TP,Exam
+Informatique Licence 3;1;UE Méthodologique;Outils de programmation scientifique;2;4;TP,Exam
+Informatique Licence 3;1;UE Méthodologique;Théorie des graphes;2;4;TD,Exam
+Informatique Licence 3;1;UE Transversale;Rédaction scientifique;1;2;TD,Exam
+Informatique Licence 3;2;UE Fondamentale 1;Système d'exploitation 2;3;5;TP,TD,Exam
+Informatique Licence 3;2;UE Fondamentale 1;Sécurité informatique;3;5;TD,Exam
+Informatique Licence 3;2;UE Fondamentale 2;Recherche d'information;3;5;TD,Exam
+Informatique Licence 3;2;UE Fondamentale 2;Fondements de l'intelligence artificielle;3;5;TD,Exam
+Informatique Licence 3;2;UE Méthodologique;Projet;4;6;TP
+Informatique Licence 3;2;UE Méthodologique;Intelligence métier;1;2;Exam
+Informatique Licence 3;2;UE Transversale;Déontologie de l'informatique;1;2;Exam
+# Mathématiques: Univ. Alger canevas, Licence 2018-2019
+Mathématiques Licence 1;1;UE Fondamentale 1;Analyse 1;4;6;TD,Exam
+Mathématiques Licence 1;1;UE Fondamentale 1;Algèbre 1;3;5;TD,Exam
+Mathématiques Licence 1;1;UE Fondamentale 2;Algorithmique et structure de données 1;4;6;TP,TD,Exam
+Mathématiques Licence 1;1;UE Fondamentale 2;Structure machine 1;3;5;TD,Exam
+Mathématiques Licence 1;1;UE Méthodologique;Terminologie scientifique;1;2;Exam
+Mathématiques Licence 1;1;UE Méthodologique;Langue étrangère 1;1;2;Exam
+Mathématiques Licence 1;1;UE Découverte;Physique 1;2;4;TD,Exam
+Mathématiques Licence 1;2;UE Fondamentale 1;Analyse 2;4;6;TD,Exam
+Mathématiques Licence 1;2;UE Fondamentale 1;Algèbre 2;2;4;TD,Exam
+Mathématiques Licence 1;2;UE Fondamentale 2;Algorithmique et structure de données 2;4;6;TP,TD,Exam
+Mathématiques Licence 1;2;UE Fondamentale 2;Structure machine 2;2;4;TD,Exam
+Mathématiques Licence 1;2;UE Méthodologique;Probabilités et statistique descriptive;2;3;TD,Exam
+Mathématiques Licence 1;2;UE Méthodologique;TIC;1;2;Exam
+Mathématiques Licence 1;2;UE Méthodologique;Outils de programmation pour les mathématiques;1;2;TP,Exam
+Mathématiques Licence 1;2;UE Transversale;Physique 2;2;3;TD,Exam
+Mathématiques Licence 2;1;UE Fondamentale;Algèbre 3;3;5;TD,Exam
+Mathématiques Licence 2;1;UE Fondamentale;Analyse 3;4;7;TD,Exam
+Mathématiques Licence 2;1;UE Fondamentale;Introduction à la topologie;3;6;TD,Exam
+Mathématiques Licence 2;1;UE Méthodologique;Analyse numérique 1;3;4;TP,TD,Exam
+Mathématiques Licence 2;1;UE Méthodologique;Logique mathématique;2;3;TD,Exam
+Mathématiques Licence 2;1;UE Méthodologique;Outils de programmation 2;1;3;TP,Exam
+Mathématiques Licence 2;1;UE Découverte;Histoire des mathématiques;1;2;Exam
+Mathématiques Licence 2;2;UE Fondamentale;Analyse 4;4;7;TD,Exam
+Mathématiques Licence 2;2;UE Fondamentale;Algèbre 4;3;5;TD,Exam
+Mathématiques Licence 2;2;UE Fondamentale;Analyse complexe;3;6;TD,Exam
+Mathématiques Licence 2;2;UE Méthodologique;Analyse numérique 2;2;4;TP,TD,Exam
+Mathématiques Licence 2;2;UE Méthodologique;Probabilités;2;3;TD,Exam
+Mathématiques Licence 2;2;UE Méthodologique;Géométrie;2;3;TD,Exam
+Mathématiques Licence 2;2;UE Découverte;Application des mathématiques aux autres sciences;1;2;Exam
+Mathématiques Licence 3;1;UE Fondamentale 1;Mesure et intégration;4;6;TD,Exam
+Mathématiques Licence 3;1;UE Fondamentale 1;Espaces vectoriels normés;3;5;TD,Exam
+Mathématiques Licence 3;1;UE Fondamentale 2;Equations différentielles;4;6;TD,Exam
+Mathématiques Licence 3;1;UE Fondamentale 2;Equations de la physique mathématique;2;5;TD,Exam
+Mathématiques Licence 3;1;UE Méthodologique;Optimisation sans contraintes;2;5;TP,TD,Exam
+Mathématiques Licence 3;1;UE Découverte;Didactique des mathématiques;1;3;Exam
+# S6: the two fondamentale modules are electives
+Mathématiques Licence 3;2;UE Fondamentale;Théorie des groupes;5;9;TD,Exam
+Mathématiques Licence 3;2;UE Fondamentale;Statistique inférentielle;5;9;TD,Exam
+Mathématiques Licence 3;2;UE Méthodologique;Transformations intégrales;2;5;TD,Exam
+Mathématiques Licence 3;2;UE Méthodologique;Géométrie différentielle;2;5;TD,Exam
+Mathématiques Licence 3;2;UE Transversale;Ethique et déontologie;2;2;Exam
+# Master IA: Univ. Batna 2, 2025-2026
+Intelligence Artificielle Master 1;1;UE Fondamentale 1;Algorithmique avancée et complexité;3;5;TP,TD,Exam
+Intelligence Artificielle Master 1;1;UE Fondamentale 1;Bases de données avancées;3;5;TP,TD,Exam
+Intelligence Artificielle Master 1;1;UE Fondamentale 2;Machine Learning;3;4;TP,TD,Exam
+Intelligence Artificielle Master 1;1;UE Fondamentale 2;Représentation des connaissances et raisonnement;3;4;TP,Exam
+Intelligence Artificielle Master 1;1;UE Méthodologique;Analyse de données;2;5;TD,Exam
+Intelligence Artificielle Master 1;1;UE Méthodologique;Méthodes d'optimisation;2;4;TD,Exam
+Intelligence Artificielle Master 1;1;UE Transversale;Réseaux avancés;1;2;TP,Exam
+Intelligence Artificielle Master 1;1;UE Découverte;Module au choix;1;1;Exam
+Intelligence Artificielle Master 1;2;UE Fondamentale 1;Deep Learning;3;5;TP,TD,Exam
+Intelligence Artificielle Master 1;2;UE Fondamentale 1;Systèmes multi-agents;3;4;TD,Exam
+Intelligence Artificielle Master 1;2;UE Fondamentale 2;Vision par ordinateur;3;5;TP,TD,Exam
+Intelligence Artificielle Master 1;2;UE Fondamentale 2;Gestion de l'incertain;3;4;TD,Exam
+Intelligence Artificielle Master 1;2;UE Méthodologique;Modélisation et simulation;2;5;TP,TD,Exam
+Intelligence Artificielle Master 1;2;UE Méthodologique;Virtualisation et Cloud;2;4;TP,Exam
+Intelligence Artificielle Master 1;2;UE Transversale;Gestion de projets informatiques;1;2;TP,Exam
+Intelligence Artificielle Master 1;2;UE Découverte;Module au choix;1;1;Exam
+Intelligence Artificielle Master 2;1;UE Fondamentale 1;Intelligence artificielle générative;3;5;TP,TD,Exam
+Intelligence Artificielle Master 2;1;UE Fondamentale 1;Métaheuristiques et algorithmes évolutionnaires;3;5;TP,TD,Exam
+Intelligence Artificielle Master 2;1;UE Fondamentale 2;Apprentissage par renforcement;3;5;TP,TD,Exam
+Intelligence Artificielle Master 2;1;UE Fondamentale 2;Reconnaissance des formes;3;3;TP,Exam
+Intelligence Artificielle Master 2;1;UE Méthodologique;Natural Language Processing;2;5;TP,TD,Exam
+Intelligence Artificielle Master 2;1;UE Méthodologique;Programmation par contraintes;2;4;TD,Exam
+Intelligence Artificielle Master 2;1;UE Transversale;Méthodologie de recherche;1;2;Exam
+Intelligence Artificielle Master 2;1;UE Découverte;Module au choix;1;1;Exam
+Intelligence Artificielle Master 2;2;UE Fondamentale;Projet de fin d'études;18;30;TP
+# Sciences de la Matière: EXAMPLE, not official
+Sciences de la Matière Licence 1;1;UE Fondamentale;Physique 1;3;6;TP,TD,Exam
+Sciences de la Matière Licence 1;1;UE Fondamentale;Chimie 1;3;6;TP,TD,Exam
+Sciences de la Matière Licence 1;2;UE Fondamentale;Physique 2;3;6;TP,TD,Exam
+Sciences de la Matière Licence 1;2;UE Fondamentale;Chimie 2;3;6;TP,TD,Exam

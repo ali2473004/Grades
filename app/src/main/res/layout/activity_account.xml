@@ -21,7 +21,7 @@
                 android:background="@drawable/cadre"/>
             <ImageView android:src="@drawable/account" android:layout_gravity="center"
                 android:layout_width="80dp" android:layout_height="80dp"/>
-            <TextView android:text="Ali Saidi&#10;ali@email.com" android:gravity="center"
+            <TextView android:id="@+id/tv_identite" android:gravity="center"
                 android:textSize="16sp" android:paddingVertical="8dp"
                 android:layout_width="match_parent" android:layout_height="wrap_content"/>
 

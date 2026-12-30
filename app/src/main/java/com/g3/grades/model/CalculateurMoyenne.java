@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.Map;
 
 public class CalculateurMoyenne {
-    private static final boolean REGLE_DE_5 = false;   // true = turned on
+    private static final boolean REGLE_DE_5 = true;   //
 
     public static boolean noteValide(double n) {
         return n >= 0 && n <= 20;

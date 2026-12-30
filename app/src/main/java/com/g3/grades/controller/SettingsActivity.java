@@ -4,11 +4,11 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.widget.ArrayAdapter;
 import android.widget.Spinner;
-import android.widget.Toast;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import com.g3.grades.MainActivity;
 import com.g3.grades.R;
+import com.g3.grades.model.Comptes;
 
 public class SettingsActivity extends AppCompatActivity {
     @Override
@@ -26,9 +26,7 @@ public class SettingsActivity extends AppCompatActivity {
                         .setMessage("This cannot be undone.")
                         .setNegativeButton("Cancel", null)
                         .setPositiveButton("Delete", (dialog, which) -> {
-                            // the real deletion comes with the database
-                            Toast.makeText(this, "Nothing to delete yet",
-                                    Toast.LENGTH_SHORT).show();
+                            Comptes.supprimer(this);
                             startActivity(new Intent(this, MainActivity.class)
                                     .addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP));
                         })

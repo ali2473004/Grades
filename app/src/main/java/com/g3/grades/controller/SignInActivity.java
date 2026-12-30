@@ -2,11 +2,13 @@ package com.g3.grades.controller;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.text.Editable;
 import android.widget.EditText;
 import android.widget.Toast;
 import androidx.appcompat.app.AppCompatActivity;
 import com.g3.grades.R;
-import com.g3.grades.model.Validation;
+import com.g3.grades.model.Comptes;
+import java.util.Locale;
 
 public class SignInActivity extends AppCompatActivity {
     @Override
@@ -22,16 +24,16 @@ public class SignInActivity extends AppCompatActivity {
 
         findViewById(R.id.btn_connexion).setOnClickListener(v -> {
             EditText email = findViewById(R.id.et_email);
-            EditText mdp = findViewById(R.id.et_mot_de_passe);
+            Editable saisie = ((EditText) findViewById(R.id.et_mot_de_passe)).getText();
+            char[] secret = new char[saisie.length()];
+            saisie.getChars(0, saisie.length(), secret, 0);
 
-            if (!Validation.emailValide(email.getText().toString().trim())) {
-                email.setError("Invalid email");
-                email.requestFocus();
-            } else if (mdp.length() == 0) {
-                mdp.setError("Enter your password");
-                mdp.requestFocus();
+            String adresse = email.getText().toString().trim().toLowerCase(Locale.ROOT);
+            if (Comptes.connecter(this, adresse, secret)) {
+                startActivity(new Intent(this, AccountActivity.class));
+                finish();
             } else {
-                message("Accounts come with the database");
+                message("Wrong email or password");
             }
         });
     }

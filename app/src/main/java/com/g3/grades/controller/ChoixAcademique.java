@@ -6,23 +6,20 @@ import android.text.TextWatcher;
 import android.widget.*;
 import androidx.appcompat.app.AlertDialog;
 import com.g3.grades.R;
+import com.g3.grades.model.AppDatabase;
+import com.g3.grades.model.CatalogueDao;
 import java.util.*;
 
 class ChoixAcademique {
     private final Activity ecran;
-    // example data, later from the database
-    private final Map<String, String[]> niveaux = new LinkedHashMap<>();
+    private final CatalogueDao dao;
 
     ChoixAcademique(Activity ecran) {
         this.ecran = ecran;
-        String[] licence = {"Select Level", "Licence 1", "Licence 2", "Licence 3"};
-        niveaux.put("Informatique", licence);
-        niveaux.put("Mathématiques", licence);
-        niveaux.put("Sciences de la Matière", licence);
-        niveaux.put("Intelligence Artificielle",
-                new String[]{"Select Level", "Master 1", "Master 2"});
-
+        dao = AppDatabase.get(ecran).catalogueDao();
         ecran.findViewById(R.id.sp_specialite).setOnClickListener(v -> chercher());
+        ecran.findViewById(R.id.sp_niveau).setEnabled(false);
+        remplir(R.id.sp_niveau, "Choose a speciality first");
 
         Calendar date = Calendar.getInstance();
         int annee = date.get(Calendar.YEAR);
@@ -32,7 +29,10 @@ class ChoixAcademique {
 
     void choisir(String specialite) {
         ((TextView) ecran.findViewById(R.id.sp_specialite)).setText(specialite + "  ▾");
-        remplir(R.id.sp_niveau, niveaux.get(specialite));
+        List<String> niveaux = new ArrayList<>(dao.niveaux(specialite));
+        niveaux.add(0, "Select Level");
+        ecran.findViewById(R.id.sp_niveau).setEnabled(true);
+        remplir(R.id.sp_niveau, niveaux.toArray(new String[0]));
     }
 
     private void chercher() {
@@ -44,7 +44,7 @@ class ChoixAcademique {
         recherche.setSingleLine();
         ListView liste = new ListView(ecran);
         ArrayAdapter<String> adapter = new ArrayAdapter<>(ecran,
-                android.R.layout.simple_list_item_1, new ArrayList<>(niveaux.keySet()));
+                android.R.layout.simple_list_item_1, new ArrayList<>(dao.specialites()));
         liste.setAdapter(adapter);
         contenu.addView(recherche);
         contenu.addView(liste);
