@@ -21,7 +21,7 @@ public abstract class AppDatabase extends RoomDatabase {
             instance = Room.databaseBuilder(context.getApplicationContext(),
                             AppDatabase.class, "grades.db")
                     .allowMainThreadQueries()
-                    .fallbackToDestructiveMigration(true)  // development only
+                                // development only line in telegram
                     .build();
             Catalogue.charger(context, instance);
             Favoris.liste.addAll(instance.catalogueDao().favoris());

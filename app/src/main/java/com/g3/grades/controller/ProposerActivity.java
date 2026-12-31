@@ -9,7 +9,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.g3.grades.R;
 
 public class ProposerActivity extends AppCompatActivity {
-    private static final String EMAIL_EQUIPE = "team@example.com";
+    private static final String EMAIL_EQUIPE = "alialisasa086@gmail.com";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
